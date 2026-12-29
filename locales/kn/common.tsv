@@ -522,9 +522,9 @@
 #	Grid Size:	
 	Grid view	ಗ್ರಿಡ್ ನೋಟ
 #	Gridline every	
-	Group	ಗ್ರೂಪ್
+	Group	ಗುಂಪು
 #	Group with	
-	Groups	ಗ್ರೂಪ್‌ಗಳು
+	Groups	ಗುಂಪುಗಳು
 #	Grout Width	
 	Guides	ಮಾರ್ಗದರ್ಶಿಗಳು
 #	Halftone Pattern	
@@ -1214,7 +1214,7 @@
 	Underline	ಅಡಿಗೆರೆ
 	Undo	ಅನ್‌ಡೂ
 #	Undo {action}	
-	Ungroup	ಅನ್‌ಗ್ರೂಪ್
+	Ungroup	ಗುಂಪು ರದ್ದುಗೊಳಿಸಿ
 #	Uniform	
 #	Union	
 	Units	ಘಟಕಗಳು
